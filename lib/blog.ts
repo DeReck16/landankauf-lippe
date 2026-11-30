@@ -20,6 +20,113 @@ export type Article = {
 
 export const ARTICLES: Article[] = [
   {
+    slug: "windenergiebereiche-regionalplan-owl-kreis-lippe",
+    title:
+      "56 Flächen, 14 Kommunen: Wo der Regionalplan OWL Windenergiebereiche im Kreis Lippe ausweist — und was das für Eigentümer bedeutet",
+    description:
+      "Der Regionalplan OWL weist seit April 2025 rund 14.000 Hektar Windenergiebereiche aus. Im Kreis Lippe sind das laut amtlicher Flächenliste 56 einzelne Gebiete in 14 der 16 Städte und Gemeinden — von 1,2-Hektar-Arealen bis zu einer 130-Hektar-Fläche bei Schlangen. Was die Kulisse für Eigentümer von Acker, Grünland und Wald praktisch bedeutet.",
+    category: "Markt",
+    publishedAt: "2026-11-30",
+    readingMinutes: 9,
+    keywords: [
+      "Windenergiebereiche Kreis Lippe",
+      "Regionalplan OWL Wind Erneuerbare Energien",
+      "Windkraft verpachten Lippe Fläche",
+      "Vorranggebiete Windenergie NRW 2026",
+      "Windenergie im Wald Kalamitätsfläche NRW",
+      "Flächenwert Windkraftgebiet Lippe",
+    ],
+    heroImage: "/blog-windenergiebereiche-owl-lippe-2026.jpg",
+    faq: [
+      {
+        q: "Was ist ein „Windenergiebereich“ im Regionalplan OWL genau?",
+        a: "Ein Windenergiebereich ist eine im Regionalplan als Vorranggebiet für die Nutzung der Windenergie festgelegte Fläche. Der Regionalrat Detmold hat die 1. Änderung des Regionalplans OWL (Wind/Erneuerbare Energien) am 24. März 2025 festgestellt; bekanntgemacht wurde sie im Gesetz- und Verordnungsblatt NRW, Ausgabe 2025 Nr. 18 vom 4. April 2025 (S. 317–330), seitdem ist sie in Kraft. Insgesamt weist sie rund 14.090 Hektar Windenergiebereiche für die gesamte Planungsregion Detmold aus (Kreise Lippe, Paderborn, Höxter, Minden-Lübbecke, Herford, Gütersloh und die Stadt Bielefeld); davon stammen rund 8.762 Hektar (62 %) aus bereits bestehenden kommunalen Konzentrationszonen. Mit der Feststellung gilt zugleich das regionale Teilflächenziel nach dem Windenergieflächenbedarfsgesetz (WindBG) für die Planungsregion Detmold als erreicht.",
+      },
+      {
+        q: "Welche Lipper Städte und Gemeinden sind betroffen?",
+        a: "Laut der amtlichen Flächenliste (Anlage 7 zum Regionalplan OWL) liegen Windenergiebereiche in 14 der 16 Lipper Kommunen: Barntrup, Blomberg, Bad Salzuflen, Detmold, Dörentrup, Extertal, Horn-Bad Meinberg, Kalletal, Lage, Lemgo, Leopoldshöhe, Lügde, Schieder-Schwalenberg und Schlangen. Keine eigene Fläche weisen Augustdorf und Oerlinghausen auf. Insgesamt sind es 56 einzelne gelistete Flächen zwischen 1,2 und 57,4 Hektar auf rein Lipper Gebiet, dazu eine 130,5 Hektar große Fläche bei Schlangen, die sich die Gemarkungsgrenze mit Bad Lippspringe im Kreis Paderborn teilt.",
+      },
+      {
+        q: "Bedeutet ein Windenergiebereich automatisch, dass dort ein Windrad gebaut werden darf?",
+        a: "Nein. Der Regionalplan legt nur die grobe Kulisse fest, innerhalb derer Windenergieanlagen regionalplanerisch Vorrang haben. Jedes einzelne Vorhaben braucht zusätzlich eine eigene immissionsschutzrechtliche Genehmigung nach dem Bundes-Immissionsschutzgesetz, in der Abstände zur Wohnbebauung, Arten-, Natur- und Lärmschutz sowie bei Waldflächen zusätzlich forstrechtliche Fragen einzeln geprüft werden. Innerhalb eines Windenergiebereichs ist ein Vorhaben also möglich und regionalplanerisch gewollt, aber nicht automatisch genehmigt.",
+      },
+      {
+        q: "Was gilt, wenn die betroffene Fläche Wald ist?",
+        a: "Windenergieanlagen im Wald sind in NRW grundsätzlich möglich, in der Praxis aber vor allem auf Kalamitätsflächen vorgesehen — also dort, wo Borkenkäfer oder Sturm den Bestand bereits genommen haben. Intakte, insbesondere Laubwaldbestände sind von vornherein ausgeschlossen. Wird Wald dauerhaft für Anlage, Kranstellfläche oder Zuwegung in Anspruch genommen, verlangt das Bundeswaldgesetz (§ 9) grundsätzlich eine Walderhaltung durch Ersatzaufforstung an anderer Stelle, in der Regel im Verhältnis von mindestens 1:1 zur umgewandelten Fläche. Für Besitzer größerer, bereits käfer- oder sturmgeschädigter Nadelholzflächen im Kreis Lippe kann das die wirtschaftlich attraktivste Nachnutzung einer Schadfläche sein.",
+      },
+      {
+        q: "Wie viel lässt sich mit einer Windkraft-Verpachtung verdienen?",
+        a: "Belastbare, flächenspezifische Zahlen für Lippe gibt es naturgemäß nicht — das hängt von Windhöffigkeit, Anlagengröße und Verhandlung ab. Zur Einordnung: Ein auf Windpacht spezialisierter Berater bezifferte die Mindestpachten für Standortflächen in der Fachpresse (topagrar, 2026) früher häufig auf 150.000 bis 200.000 € pro Anlage und Jahr, aktuell eher auf 50.000 bis 100.000 € — meist als Kombination aus Festbetrag und Umsatzbeteiligung am Stromertrag. Über Poolmodelle verdienen zudem Nachbarflächen mit, die nur als Abstandsfläche dienen oder die Zuwegung tragen, auch ohne eigene Anlage. Diese Größenordnungen sind allgemeine Markttendenzen aus der Fachpresse, keine Zusage für eine konkrete Fläche im Kreis Lippe.",
+      },
+    ],
+    content: `
+<p class="lead">Seit dem <strong>4. April 2025</strong> ist es amtlich: Der Regionalplan Ostwestfalen-Lippe weist in seiner 1. Änderung (Wind/Erneuerbare Energien) rund <strong>14.090 Hektar</strong> als Vorranggebiete für Windenergie aus. Für den Kreis Lippe heißt das konkret: <strong>56 einzelne Flächen in 14 der 16 Städte und Gemeinden</strong>, von kleinen 1,2-Hektar-Arealen bis zu einer 130 Hektar großen Fläche bei Schlangen. Wo genau diese Flächen liegen, was ein solcher „Windenergiebereich“ rechtlich bedeutet — und was das für Eigentümer von Acker, Grünland und Wald in Lippe wert sein kann.</p>
+
+<figure>
+<img src="/blog-windenergiebereiche-owl-lippe-2026.jpg" alt="Windenergieanlagen am Waldrand zwischen herbstlichen Feldern und Hecken im Lipper Bergland" width="1600" height="904" style="width:100%;height:auto;border-radius:14px" loading="lazy" />
+<figcaption>Windenergieanlagen am Waldrand: Genau an solchen Übergängen zwischen Offenland und geschädigtem Nadelholzbestand sucht der Regionalplan OWL seine Vorranggebiete.</figcaption>
+</figure>
+
+<h2>Das Wichtigste in Kürze</h2>
+<ul>
+<li><strong>Rechtsgrundlage:</strong> Regionalrat Detmold, Feststellungsbeschluss vom 24.03.2025; bekanntgemacht GV. NRW. 2025 Nr. 18 vom 4.4.2025, S. 317–330; seitdem in Kraft.</li>
+<li><strong>Umfang:</strong> rund 14.090 ha Windenergiebereiche für die gesamte Planungsregion Detmold, davon rund 8.762 ha (62 %) aus kommunalen Konzentrationszonen übernommen. Das Teilflächenziel nach dem WindBG gilt für die Region als erreicht.</li>
+<li><strong>Kreis Lippe:</strong> 56 gelistete Einzelflächen in 14 von 16 Kommunen — nur Augustdorf und Oerlinghausen haben keine eigene Fläche.</li>
+<li><strong>Kein Freifahrtschein:</strong> Der Regionalplan setzt nur die Kulisse. Jedes Windrad braucht zusätzlich eine eigene immissionsschutzrechtliche Genehmigung.</li>
+<li><strong>Wald möglich, aber nicht überall:</strong> In NRW vor allem auf Kalamitätsflächen, mit Ersatzaufforstungspflicht bei dauerhafter Waldumwandlung.</li>
+</ul>
+
+<h2>Was der Regionalplan OWL festgelegt hat</h2>
+<p>Nordrhein-Westfalen muss nach dem Landesentwicklungsplan und dem bundesweiten Windenergieflächenbedarfsgesetz (WindBG) bis Ende 2032 einen bestimmten Flächenanteil für Windenergie ausweisen — für die Planungsregion Detmold lag die Vorgabe bei mindestens 13.888 Hektar. Mit der <strong>1. Änderung des Regionalplans OWL (Wind/Erneuerbare Energien)</strong>, die der Regionalrat Detmold am 24. März 2025 festgestellt hat, kommt die Region mit rund <strong>14.090 Hektar</strong> über diese Marke — das Teilflächenziel gilt damit als erreicht. Bekanntgemacht wurde die Änderung im Gesetz- und Verordnungsblatt NRW, Ausgabe 2025 Nr. 18 vom 4. April 2025 (S. 317 bis 330); seit diesem Tag ist sie rechtlich wirksam.</p>
+<p>Gut sechs von zehn Hektar (rund 8.762 ha, 62 %) waren bereits zuvor als kommunale Konzentrationszonen in Bebauungs- oder Flächennutzungsplänen ausgewiesen und wurden in den Regionalplan übernommen. Der Rest sind neu hinzugekommene Flächen, die die Bezirksregierung Detmold im Planungsverfahren nach einem einheitlichen Kriterienkatalog ermittelt und mit den Kreisen, Kommunen und Trägern öffentlicher Belange abgestimmt hat — für den Kreis Lippe liegt dazu eine eigene Synopse der Stellungnahmen aus der Öffentlichkeitsbeteiligung vor.</p>
+
+<h2>Die 56 Flächen im Kreis Lippe im Überblick</h2>
+<p>Die amtliche Flächenliste (Anlage 7 zum Regionalplan) weist für den Kreis Lippe 56 einzelne Windenergiebereiche aus, verteilt auf 14 der 16 Städte und Gemeinden. Eine Auswahl nach Kommune (Anzahl der gelisteten Flächen und Größenspanne):</p>
+<ul>
+<li><strong>Barntrup:</strong> 2 Flächen, 23,7 und 26,8 ha.</li>
+<li><strong>Blomberg:</strong> 9 Flächen (eine davon gemeinsam mit Detmold, eine mit Lemgo), von 2,2 bis 44,7 ha.</li>
+<li><strong>Detmold:</strong> 2 eigene Flächen (12,2 und 16,6 ha) plus die mit Blomberg geteilte Fläche.</li>
+<li><strong>Dörentrup:</strong> 2 eigene Flächen (1,8 und 18,5 ha) plus eine mit Kalletal geteilte Fläche von 51,7 ha.</li>
+<li><strong>Extertal:</strong> 6 Flächen, 2,1 bis 9,4 ha.</li>
+<li><strong>Horn-Bad Meinberg:</strong> 4 Flächen, 12,8 bis 52,5 ha.</li>
+<li><strong>Kalletal:</strong> 8 eigene Flächen (2,0 bis 49,3 ha) plus die mit Dörentrup geteilte Fläche.</li>
+<li><strong>Lage:</strong> 1 Fläche, 13,1 ha.</li>
+<li><strong>Lemgo:</strong> 7 eigene Flächen (2,0 bis 22,4 ha) plus die mit Blomberg geteilte Fläche.</li>
+<li><strong>Leopoldshöhe:</strong> 1 Fläche, 23,5 ha.</li>
+<li><strong>Lügde:</strong> 6 Flächen, 1,2 bis 19,0 ha.</li>
+<li><strong>Bad Salzuflen:</strong> 2 Flächen, 6,3 und 20,3 ha.</li>
+<li><strong>Schieder-Schwalenberg:</strong> 1 Fläche, 57,4 ha — die größte rein Lipper Einzelfläche.</li>
+<li><strong>Schlangen:</strong> 2 eigene Flächen (2,1 und 15,4 ha) plus eine 130,5 ha große Fläche, die sich die Gemarkungsgrenze mit Bad Lippspringe im Kreis Paderborn teilt — die größte Fläche der gesamten Liste.</li>
+</ul>
+<p><strong>Keine eigene Fläche</strong> weisen Augustdorf und Oerlinghausen auf — beide Gemeinden fehlen in der Anlage 7 vollständig. Warum, sagt das Dokument nicht; wer dort Flächen besitzt, sollte das nicht als Dauerzustand annehmen, sondern bei künftigen Planänderungen im Blick behalten.</p>
+
+<h2>Was ein „Windenergiebereich“ rechtlich bedeutet — und was nicht</h2>
+<p>Ein Windenergiebereich ist ein <strong>Vorranggebiet</strong>: Die Regionalplanung hat die Fläche als grundsätzlich geeignet und gewollt für Windenergie eingestuft und damit anderen, konkurrierenden Nutzungen in der Abwägung vorgezogen. Das ist mehr als eine unverbindliche Absicht — Projektentwickler richten ihre Standortsuche gezielt an dieser Kulisse aus, weil außerhalb der ausgewiesenen Bereiche neue Anlagen regelmäßig deutlich schwerer durchzusetzen sind.</p>
+<p>Es ist aber <strong>kein Freifahrtschein</strong>: Jede einzelne Anlage braucht zusätzlich eine eigene immissionsschutzrechtliche Genehmigung, in der Abstände zur Wohnbebauung, Arten- und Naturschutz (etwa Rotmilan oder Schwarzstorch), Lärm und Schattenwurf sowie — bei Waldflächen — forstrechtliche Fragen im Einzelfall geprüft werden. Liegt ein Flurstück in einem Windenergiebereich, ist ein Vorhaben dort also möglich und regionalplanerisch priorisiert, aber nicht automatisch genehmigt.</p>
+
+<h2>Wenn die Fläche Wald ist: Kalamitätsfläche statt intakter Bestand</h2>
+<p>Für Lipper Waldbesitzer ist die wichtigste Einschränkung die forstliche: Windenergieanlagen im Wald sind in NRW planungsrechtlich vor allem auf <strong>bereits geschädigten Nadelholzbeständen</strong> vorgesehen — dort, wo Borkenkäfer oder Sturmwurf den Bestand bereits genommen haben. Intakte Laubwaldbestände sind von der Nutzung grundsätzlich ausgeschlossen. Für Flächen im Kreis Lippe mit Käferholz- oder Sturmwurf-Vorgeschichte, wie wir sie in <a href="/blog/kaeferholz-sturmwurf-lippe-privatwald">Käferholz und Sturmwurf im Lipper Privatwald</a> eingeordnet haben, ist das eine zusätzliche Option neben Wiederbewaldung oder Verkauf.</p>
+<p>Wird Wald für Anlage, Kranstellfläche oder Zuwegung dauerhaft umgewandelt, verlangt das Bundeswaldgesetz (§ 9) grundsätzlich eine Walderhaltung durch <strong>Ersatzaufforstung an anderer Stelle</strong>, üblicherweise im Verhältnis von mindestens 1:1 zur umgewandelten Fläche — eine zusätzliche Position, die in die Verhandlung mit dem Projektentwickler gehört, nicht aber den Eigentümer selbst zur Aufforstung verpflichtet, wenn dies vertraglich dem Betreiber auferlegt wird.</p>
+
+<h2>Was eine Windkraft-Fläche wirtschaftlich wert sein kann</h2>
+<p>Belastbare, auf den Kreis Lippe bezogene Pachtzahlen gibt es nicht — zu unterschiedlich sind Windhöffigkeit, Anlagengröße und Verhandlungsgeschick. Zur groben Einordnung: Ein auf Windpacht spezialisierter Berater bezifferte in einem Fachpresse-Interview (topagrar, 2026) die Mindestpachten für Standortflächen früher häufig auf <strong>150.000 bis 200.000 €</strong> pro Anlage und Jahr, aktuell eher auf <strong>50.000 bis 100.000 €</strong> — meist als Kombination aus Festbetrag und Umsatzbeteiligung am Stromertrag. Das ist eine allgemeine Markttendenz aus der bundesweiten Fachpresse, keine Zusage für eine konkrete Lipper Fläche.</p>
+<p>Wichtig für Eigentümer kleinerer oder nur angrenzender Flurstücke: Moderne Windparks arbeiten regelmäßig mit <strong>Poolmodellen</strong>. Dabei werden alle beteiligten Flurstücke eines Windfelds zusammengefasst, und jeder Eigentümer erhält einen Anteil an der Gesamtpacht — auch wer nur eine Abstandsfläche, eine vom Rotor überstrichene Teilfläche oder die Zuwegung stellt, ohne dass auf dem eigenen Grundstück eine Anlage steht. Ein kleiner Flächenstreifen am Rand eines Windenergiebereichs kann damit über Jahrzehnte Einnahmen bringen, auch ohne eigenen Mastfuß.</p>
+
+<h2>Was Sie als Eigentümer jetzt tun sollten</h2>
+<ul>
+<li><strong>Lage zur Windkulisse prüfen.</strong> Ob ein konkretes Flurstück innerhalb, am Rand oder außerhalb eines Windenergiebereichs liegt, lässt sich anhand von Gemarkung und Flurstück klären — wir übernehmen das kostenlos im <a href="/windkraft-verpachten">Wind-Flächen-Check</a>.</li>
+<li><strong>Mehrere Angebote einholen.</strong> Der Wettbewerb der Projektentwickler um gute Standorte ist in den vergangenen Jahren gewachsen — das erste Angebot ist selten das beste.</li>
+<li><strong>Bei Waldflächen die Vorgeschichte klären.</strong> Käfer- oder sturmgeschädigte Nadelholzbestände haben planungsrechtlich bessere Chancen als intakter Laubwald; Ersatzaufforstungspflichten gehören in die Vertragsverhandlung.</li>
+<li><strong>Nicht nur Windkraft denken.</strong> Für Flächen außerhalb der Windkulisse oder mit anderem Nutzungsprofil kann Agri-Photovoltaik oder ein Batteriespeicher die passendere Option sein — eingeordnet in unseren Beiträgen zu <a href="/blog/agri-photovoltaik-ackerland-pacht-kreis-lippe">Agri-Photovoltaik auf Ackerland</a> und <a href="/blog/batteriespeicher-ackerland-pacht-lippe">Batteriespeichern auf Pachtflächen</a>.</li>
+<li><strong>Verkauf statt Verpachtung abwägen.</strong> Eine Lage in der Windkulisse wirkt sich auch auf den Verkaufswert einer Fläche aus — wie sich Bodenrichtwert und tatsächlich erzielbarer Marktpreis unterscheiden können, zeigt unser Beitrag <a href="/blog/bodenrichtwert-vs-marktpreis-lippe">Bodenrichtwert vs. Marktpreis in Lippe</a>.</li>
+</ul>
+
+<p>Wenn Sie wissen wollen, ob Ihr Flurstück in einem der ausgewiesenen Windenergiebereiche liegt oder wie sich die Lage auf den Wert Ihrer Fläche auswirkt, nutzen Sie unseren <a href="/windkraft-verpachten">kostenlosen Wind-Flächen-Check</a> oder unsere allgemeine <a href="/flaeche-bewerten">Wertindikation</a>. Für Flächen mit Verkaufsabsicht sprechen Sie uns direkt über das <a href="/kontakt">Kontaktformular</a> an.</p>
+
+<p class="text-sm text-stone-500"><em>Stand: 30. November 2026. Quellen: Bezirksregierung Detmold / Regionalrat Detmold, Feststellungsbeschluss zur 1. Änderung des Regionalplans OWL (Wind/Erneuerbare Energien) vom 24.03.2025 nebst Anlage 7 „Windenergiebereiche“; Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen, Ausgabe 2025 Nr. 18 vom 4.4.2025, S. 317–330; Landesentwicklungsplan NRW (Ziel 10.2-2) und Windenergieflächenbedarfsgesetz (WindBG); Bundeswaldgesetz § 9; topagrar.com (Fachbeitrag zu Windpacht-Konditionen, 2026). Dieser Beitrag ersetzt keine individuelle Rechts- oder Fachberatung zu Ihrer Fläche.</em></p>
+`,
+  },
+  {
     slug: "borkenkaefer-winter-2026-massnahmen-fichte-lippe",
     title:
       "Borkenkäfer 2025: Ruhigste Käfersaison seit der Kalamität — warum Fichtenbesitzer in Lippe trotzdem bis März raus müssen, und zwar ohne Chemie",
