@@ -1,5 +1,5 @@
 import { GRUSS } from "@/lib/portal/gruss";
-import { grobeGroesse } from "@/lib/portal/texte";
+import { bodengueteText, grobeGroesse } from "@/lib/portal/texte";
 import { formatGroesse, type LeadView } from "./model";
 
 // Anonyme Hinweistexte für beide Seiten eines Paares — ohne Namen, Kontakt-
@@ -37,6 +37,7 @@ export function hinweisAnSuchenden(
   opt: { eigeneFlaeche?: boolean } = {},
 ): string {
   const groesse = grobeGroesse(angebot.groesseWert);
+  const bodenguete = bodengueteText(angebot);
   const art = angebot.art === "kauf" ? "zum Verkauf" : "zur Verpachtung";
   const ort = gemeindeAngebot || "Ihrer Suchregion";
   const eigen = opt.eigeneFlaeche
@@ -44,7 +45,7 @@ export function hinweisAnSuchenden(
     : "";
   return `${anrede(gesuch)}
 
-zu Ihrem Gesuch haben wir ein passendes Angebot: ${typText(angebot.typ)}${groesse ? `, ${groesse}` : ""}, im Raum ${ort}, ${art}.${eigen}
+zu Ihrem Gesuch haben wir ein passendes Angebot: ${typText(angebot.typ)}${groesse ? `, ${groesse}` : ""}, im Raum ${ort}, ${art}${bodenguete ? `, ${bodenguete}` : ""}.${eigen}
 
 Den Eigentümer fragen wir gleichzeitig, ob er mit einem Kontakt einverstanden ist. Ihre Kontaktdaten geben wir erst weiter, wenn Sie beide zugestimmt haben.
 

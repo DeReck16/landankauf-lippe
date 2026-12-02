@@ -145,7 +145,8 @@ export function vorgemerkteFlaechen(gesuchId: string, zustand: Zustand, leads: L
     const a = byId.get(aId);
     if (!a) continue;
     const e = T.anonymeEckdaten(a, grobeLage(a, zustand.orte));
-    out.push(`${e.typ}, ${e.groesse}, Raum ${e.lage}, ${e.art}${istEigeneFlaeche(a, a.meta) ? " — eigene Fläche des Geschäftsführers, ohne Provision" : ""}`);
+    const bodenguete = T.bodengueteText(a);
+    out.push(`${e.typ}, ${e.groesse}, Raum ${e.lage}, ${e.art}${bodenguete ? `, ${bodenguete}` : ""}${istEigeneFlaeche(a, a.meta) ? " — eigene Fläche des Geschäftsführers, ohne Provision" : ""}`);
   }
   return out;
 }

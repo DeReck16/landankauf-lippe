@@ -119,6 +119,14 @@ export function grobeGroesse(g: { minHa: number | null; maxHa: number | null }):
   return grobeHa(ok(minHa) ? minHa : ok(maxHa) ? maxHa : null) ?? "";
 }
 
+/** Bodengüte eines Angebots für anonyme Texte (nur Acker/Grünland): freiwillige Ackerzahl des Eigentümers, sonst „noch nicht bekannt“ — nie geschätzt. */
+export function bodengueteText(l: LeadView): string {
+  if (l.rolle !== "angebot" || (l.typ !== "Ackerland" && l.typ !== "Wiese / Grünland")) return "";
+  const roh = l.meta.boerse?.details?.ackerzahl?.trim();
+  if (!roh) return "Bodenpunkte noch nicht bekannt";
+  return /\d/.test(roh) && !/zahl|punkt/i.test(roh) ? `Ackerzahl ca. ${roh}` : roh;
+}
+
 /** Anonyme Eckdaten der Gegenseite (vor der Freigabe) — Angebote mit gerundeter Größe. */
 export function anonymeEckdaten(l: LeadView, lage: string): { typ: string; groesse: string; lage: string; art: string } {
   return {
