@@ -119,12 +119,22 @@ export function grobeGroesse(g: { minHa: number | null; maxHa: number | null }):
   return grobeHa(ok(minHa) ? minHa : ok(maxHa) ? maxHa : null) ?? "";
 }
 
-/** Bodengüte eines Angebots für anonyme Texte (nur Acker/Grünland): freiwillige Ackerzahl des Eigentümers, sonst „noch nicht bekannt“ — nie geschätzt. */
+/** Nur Zahl oder Spanne, optional mit Wort davor/dahinter („Ackerzahl ca. 45“, „35–45“, „45 Bodenpunkte“) — alles andere ist Freitext und wird nie übernommen. */
+const ACKERZAHL_FORMAT = /^(?:(?:acker|grünland|boden)(?:zahl|punkte)?:?\s*)?(?:ca\.?\s*)?(\d{1,3})(?:\s*[-–]\s*(\d{1,3}))?(?:\s*(?:boden)?punkte)?$/i;
+
+/**
+ * Bodengüte eines Angebots für anonyme Texte (nur Acker/Grünland). Die Ackerzahl ist eine freiwillige Angabe des Eigentümers
+ * und zählt nur, solange seine Einwilligung zur anonymen Veröffentlichung gilt; der Text wird aus den Zahlen neu gebaut,
+ * damit kein Freitext (Name, Link, Ort) in eine Mail vor der Freigabe gelangt. Sonst „noch nicht bekannt“ — nie geschätzt.
+ */
 export function bodengueteText(l: LeadView): string {
   if (l.rolle !== "angebot" || (l.typ !== "Ackerland" && l.typ !== "Wiese / Grünland")) return "";
-  const roh = l.meta.boerse?.details?.ackerzahl?.trim();
-  if (!roh) return "Bodenpunkte noch nicht bekannt";
-  return /\d/.test(roh) && !/zahl|punkt/i.test(roh) ? `Ackerzahl ca. ${roh}` : roh;
+  const b = l.meta.boerse;
+  const treffer = b?.einwilligung && !b.widerrufenAm ? ACKERZAHL_FORMAT.exec(b.details?.ackerzahl?.trim() ?? "") : null;
+  const von = Number(treffer?.[1]);
+  const bis = treffer?.[2] ? Number(treffer[2]) : null;
+  if (!treffer || von < 1 || von > 120 || (bis !== null && (bis <= von || bis > 120))) return "Bodenpunkte noch nicht bekannt";
+  return `${l.typ === "Ackerland" ? "Ackerzahl" : "Grünlandzahl"} ca. ${bis ? `${von}–${bis}` : von}`;
 }
 
 /** Anonyme Eckdaten der Gegenseite (vor der Freigabe) — Angebote mit gerundeter Größe. */
